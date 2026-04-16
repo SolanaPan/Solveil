@@ -1,0 +1,17 @@
+.DS_Store
+target/
+program/target/
+artifacts/circuits/powersOfTau28_hez_final_18.ptau
+artifacts/circuits/transaction2_0.zkey
+scripts/node_modules/
+scripts/.env
+anchor/.anchor
+anchor/.DS_Store
+anchor/target
+anchor/**/*.rs.bk
+anchor/node_modules
+anchor/test-ledger
+anchor/.yarn
+anchor/deploy-keypair.json
+anchor/deploy-keypair_old.json
+anchor/solveil-keypair.json
